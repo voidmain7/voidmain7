@@ -15,6 +15,8 @@
 - 🎮 **Estación de control con ESP32-S3** — dispositivo con sensores integrados, del PCB al firmware
 - 🧊 **Modelado 3D** — diseño de piezas y carcasas según lo que cada proyecto pida o para el juego con unity
 
+🤖 **Y de paso…** he ido montando herramientas pequeñas para uso personal con ayuda de Claude (gestión de horas, generación de documentos, automatizaciones varias). Nada del otro mundo, pero me sirven en el día a día y aprendo mucho haciéndolas.
+
 🔗 **[Visita mi landing page](https://voidmain7.github.io/LandingPage/)** para ver el juego y otros proyectos en detalle
 
 ### 🧰 Stack / Herramientas
