@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm voidmain7 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=800&color=00FF9C&center=true&vCenter=true&width=480&lines=Soldering+things+together...;Building+a+Survival+game+in+Unity+%F0%9F%8C%B2;Wiring+an+ESP32-S3+control+station+%F0%9F%8E%AE;Modeling+parts+in+3D+%F0%9F%A7%8A;Debugging+at+3AM+again+%E2%98%95;99%25+finished%2C+as+always+%F0%9F%98%85;WIP+always+%F0%9F%9A%A7" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=800&color=00FF9C&center=true&vCenter=true&width=480&lines=Soldering+things+together...;Building+a+co-op+Survival+game+in+Unity+%F0%9F%8C%B2;Wiring+an+ESP32-S3+handheld+multitool+%F0%9F%8E%AE;Modeling+parts+in+3D+%F0%9F%A7%8A;Debugging+at+3AM+again+%E2%98%95;99%25+finished%2C+as+always+%F0%9F%98%85;WIP+always+%F0%9F%9A%A7" alt="Typing SVG" />
 </p>
 <p align="center">
   🔧 Electronics hobbyist &nbsp;|&nbsp; 🛠️ Gaming and indie dev &nbsp;|&nbsp; 🚧 Permanent work in progress
@@ -11,11 +11,11 @@
 
 ### ⚡ Mis tres focos
 
-- 🌲 **Survival 3D en Unity** — sistema de supervivencia, mundo abierto y mecánicas de exploración
-- 🎮 **Estación de control con ESP32-S3** — dispositivo con sensores integrados, del PCB al firmware
-- 🧊 **Modelado 3D** — diseño de piezas y carcasas según lo que cada proyecto pida o para el juego con unity
+- 🌲 **Survival 3D cooperativo en Unity** — mundo abierto, supervivencia y exploración, ahora también en cooperativo
+- 🎮 **Multiherramienta portátil con ESP32-S3** — gadget de mano con pantalla táctil y sensores para testear y flashear placas por Wi-Fi y BLE, del PCB y la carcasa al firmware (con más pinta de pistola de ciencia ficción que de herramienta 😅)
+- 🧊 **Modelado e impresión 3D** — diseño piezas y carcasas en Blender, Fusion 360 o SolidWorks y las imprimo yo mismo, tanto para la electrónica como para el juego
 
-🤖 **Y de paso…** he ido montando herramientas pequeñas para uso personal con ayuda de Claude (gestión de horas, generación de documentos, automatizaciones varias). Nada del otro mundo, pero me sirven en el día a día y aprendo mucho haciéndolas.
+🤖 **Y de paso…** he ido montando herramientas pequeñas para uso personal con Claude como copiloto (gestión de horas, generación de documentos, automatizaciones varias). Nada del otro mundo, pero me sirven en el día a día, aprendo mucho haciéndolas y, la verdad, nos entendemos bastante bien.
 
 🔗 **[Visita mi landing page](https://voidmain7.github.io/LandingPage/)** para ver el juego y otros proyectos en detalle
 
@@ -42,12 +42,6 @@
 <p align="left">
   <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat&logo=kicad&logoColor=white" />
   <img src="https://img.shields.io/badge/Proteus-1C7E33?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz48c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+PHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFM3LjUyIDIgMTIgMnptLTIgMTVoNHYyaC00em0wLTRoNHY0aC00em0wLTRoNHY0aC00em0tMi00aDJ2MmgtMnoiLz48L3N2Zz4%3D&logoColor=white" />
-</p>
-
-#### 📊 Equipos de Medición
-<p align="left">
-  <img src="https://img.shields.io/badge/Osciloscopio-FF6B6B?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz48c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+PHBhdGggZD0iTTMgMkg1VjEySzEyVjJIMjFWMTJIMjNWMjBIMVYxMkgzVjJaIi8+PC9zdmc%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Multímetro-4ECDC4?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz48c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+PHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFM3LjUyIDIgMTIgMnptMCA4YTIgMiAwIDEgMCAwLTQgMiAyIDAgMCAwIDAgNHptNSAwaDN2Mkg0djNoMXYtMmg3djNoMXYtM3oiLz48L3N2Zz4%3D&logoColor=white" />
 </p>
 
 #### 🎨 Diseño 3D & CAD
